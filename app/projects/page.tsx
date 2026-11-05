@@ -12,10 +12,22 @@ const playFairDisplay = Playfair_Display({
 
 const projects = [
   {
-    name: "Holy Creed",
+    name: "Holycreed",
     description:
       "A cross-platform faith app that delivers a fresh creed to read and reflect on every day, with a clean, focused reading experience.",
     url: "https://holycreed.app",
+  },
+  {
+    name: "Chowbot",
+    description:
+      "An MCP server that allows users to order food from Chowdeck using AI assistants through MCP.",
+    url: "https://chowbot.adedoyin.dev",
+  },
+  {
+    name: "Blueprint",
+    description:
+      "Blueprint turns a plain-language prompt into a full system architecture, database schema, and deployment plan, before you write any code.",
+    url: "https://blueprint.adedoyin.dev",
   },
   {
     name: "Leetbase",
@@ -37,7 +49,7 @@ const Projects = () => {
       <h1
         className={cn(
           playFairDisplay.className,
-          "text-3xl lg:text-[50px] mb-3 font-medium text-center"
+          "text-3xl lg:text-[50px] mb-3 font-medium text-center",
         )}
       >
         My Projects
