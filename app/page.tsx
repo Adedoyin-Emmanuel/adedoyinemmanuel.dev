@@ -29,26 +29,26 @@ const Home = () => {
           <p>
             Hi, I'm Adedoyin Emmanuel Adeniyi. I currently work at ({" "}
             <ColoredLink href="https://nativelyai.com">Natively AI</ColoredLink>{" "}
-            , <ColoredLink href="https://lablab.ai">Lablab.ai</ColoredLink> ) as
-            a Product Engineer & Technical Judge. Ex{" "}
+            , <ColoredLink href="https://lablab.build">Lablab</ColoredLink> ) as
+            a Junior Team Lead, Product Engineer & Technical Judge. Ex{" "}
             <ColoredLink href="https://punch.cool">Punch Agency</ColoredLink>
           </p>
 
           <br />
           <p>
             I'm currently building{" "}
-            <ColoredLink href="https://holycreed.app">Holy Creed</ColoredLink>{" "}
+            <ColoredLink href="https://holycreed.app">Holycreed</ColoredLink>{" "}
             and maintaining my open source projects such as{" "}
-            <ColoredLink href="https://github.com/adedoyin-emmanuel/telebot">
-              Telebot
+            <ColoredLink href="https://chowbot.adedoyin.dev">
+              Chowbot
             </ColoredLink>
             ,{" "}
-            <ColoredLink href="https://leetbase.adedoyin.dev">
-              Leetbase
+            <ColoredLink href="https://blueprint.adedoyin.dev">
+              Blueprint
             </ColoredLink>{" "}
             and{" "}
-            <ColoredLink href="https://github.com/adedoyin-emmanuel/tsfluent">
-              Tsfluent
+            <ColoredLink href="https://leetbase.adedoyin.dev">
+              Leetbase
             </ColoredLink>
             .
           </p>

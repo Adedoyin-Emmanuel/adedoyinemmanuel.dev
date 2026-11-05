@@ -53,23 +53,60 @@ const HallOfFame = () => {
         <ul className="list-disc list-inside">
           <li className="mb-6 list-none">
             <div className="font-bold text-lg mb-2">
-              Product Engineer & Technical Judge @ {" "}
+              Junior Team Lead, Product Engineer & Technical Judge @{" "}
               <Link href="https://nativelyai.com" className="underline text-blue-500" target="_blank">NativelyAI</Link>
               {" "}&{" "}
-              <Link href="https://lablab.ai" className="underline text-blue-500" target="_blank">LabLab.ai</Link>
+              <Link href="https://lablab.build" className="underline text-blue-500" target="_blank">LabLab</Link>
             </div>
             <ul className="list-disc list-inside space-y-2 pl-4">
               <li>
-                <span className="font-medium text-foreground">Agentic Core Architectures:</span> Engineered autonomous state machines for task execution within <span className="italic">Builder</span>, enabling LLM agents to auto-start, self-assign, track, and complete full-stack features sequentially.
+                <span className="font-medium text-foreground">Team Leadership:</span> I coordinate engineering activities, keep track of team progress, follow up on tasks and deliverables, and support the team to make sure we're building and shipping products effectively, while staying actively involved in product development and technical implementation.
               </li>
               <li>
-                <span className="font-medium text-foreground">Agent Behavior & Guardrails:</span> Designing alignment protocols to eliminate non-deterministic UI output, reducing streaming latency over broken sockets, and writing security rules to neutralize prompt injection and jailbreaks.
+                <span className="font-medium text-foreground">Builder:</span> Building and shipping production features for <span className="italic">Builder</span>, an AI-powered software development platform used by 10,000+ users.
               </li>
               <li>
-                <span className="font-medium text-foreground">Custom Design System Implementation:</span> Re-architected the layout engine for generated projects, shifting output away from generic code templates toward a standardized design token system.
+                <span className="font-medium text-foreground">Agentic Core Architectures:</span> Engineered autonomous state machines for task execution within Builder, enabling LLM agents to auto-start, self-assign, track, and complete full-stack features sequentially.
               </li>
               <li>
-                <span className="font-medium text-foreground">Developer Relations & Technical Evaluation:</span> Serve as an official Hackathon Judge and engineering mentor at Lablab.ai, alongside leading DevRel hotfix responses for beta platform testers.
+                <span className="font-medium text-foreground">AI Design Skill:</span> Developed an AI design skill that enables Builder's agents to generate beautiful, functional, and accessible websites and applications.
+              </li>
+              <li>
+                <span className="font-medium text-foreground">Design System:</span> Led the design system initiative, setting up its repository, development workflows, deployment pipeline, and ESLint standards, and building reusable components with Storybook documentation. Migrated product components to the shared design system and re-architected the generated-project layout engine around reusable components and design tokens.
+              </li>
+              <li>
+                <span className="font-medium text-foreground">Agent Behavior & Reliability:</span> Eliminated non-deterministic UI output, fixed streaming failures and edge cases in AI-driven interface generation, and wrote security rules to neutralize prompt injection and jailbreaks.
+              </li>
+              <li>
+                <span className="font-medium text-foreground">Developer Relations & Technical Evaluation:</span> Official Hackathon Judge and engineering mentor at Lablab.ai, working directly with developers and product stakeholders and shipping critical fixes for beta users.
+              </li>
+            </ul>
+          </li>
+
+          <li className="mb-6 list-none">
+            <div className="font-bold text-lg mb-2">Hackathons: Mentor & Technical Judge</div>
+            <ul className="list-disc list-inside space-y-2 pl-4">
+              <li>
+                Hackathon mentor and technical judge at the{" "}
+                <Link
+                  href="https://lablab.build/ai-hackathons/nativebuilder-build-without-limits"
+                  className="underline text-blue-500"
+                  target="_blank"
+                >
+                  NativeBuilder: Build Without Limits
+                </Link>{" "}
+                hackathon on Lablab, which we organized. It drew over 3,000 participants and hundreds of shipped products.
+              </li>
+              <li>
+                Technical IBM mentor at the{" "}
+                <Link
+                  href="https://lablab.build/ai-hackathons/ibm-bob-2-hackathon"
+                  className="underline text-blue-500"
+                  target="_blank"
+                >
+                  IBM Bob 2 Hackathon
+                </Link>
+                .
               </li>
             </ul>
           </li>
@@ -145,6 +182,19 @@ const HallOfFame = () => {
       <section className="mb-8">
         <h2 className="text-2xl font-bold mb-4">Open Source Contributions</h2>
         <ul className="list-disc list-inside">
+          <li>
+            Creator of{" "}
+            <Link
+              href="https://chowbot.adedoyin.dev"
+              className="underline text-blue-500"
+              target="_blank"
+            >
+              Chowbot
+            </Link>{" "}
+            — an MCP server that lets you order food from Chowdeck straight from
+            your AI assistant.
+          </li>
+
           <li>
             Creator of{" "}
             <Link

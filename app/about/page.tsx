@@ -48,33 +48,45 @@ const About = () => {
 
           <div className="lg:my-0 my-3">
             <p>
-              I'm a Product Engineer. I'm also an alumnus of the{" "}
+              I'm a Product Engineer and Junior Team Lead at{" "}
+              <Link href="https://nativelyai.com" className="underline text-blue-500">
+                Natively AI
+              </Link>
+              , where I work on Builder. I'm an alumnus of the{" "}
               <Link href="https://alxafrica.com" className="underline text-blue-500">
                 ALX Software Engineering Program
               </Link>{" "}
-              and a Computer Science major. I also build fullstack applications
-              (Web Apps and Mobile apps). I build fast, accessible and seamless
-              user interfaces along with scalable backend systems. I'm the
-              dependency that any engineering team can count on to build
-              production ready applications with Godspeed.
-            </p>
-
-            <Separator className="my-5" />
-
-            <p>
-              I mostly work with <span className="font-semibold">TypeScript,
-              Python, Next.js, and Node.js</span>. A lot of what I do these days
-              is building AI agents and making them behave, plus the usual product
-              work: clean APIs, scalable backend APIs, seamless and accessible
-              frontends, and shipping code that doesn't break.
+              and a Computer Science major.
             </p>
 
             <br />
 
             <p>
-              I also judge and mentor at AI hackathons, and I build open source
-              tools and libraries in my spare time. I share most of them because I
-              like helping other devs ship faster.
+              I build fullstack web and mobile apps, mostly with{" "}
+              <span className="font-semibold">
+                TypeScript, Python, Next.js and Node.js
+              </span>
+              . I like working on both ends: fast, accessible interfaces on the
+              front, and backends that hold up as the product grows.
+            </p>
+
+            <br />
+
+            <p>
+              Lately I've been exploring AI integrations and building MCP
+              servers. That's how{" "}
+              <Link href="https://chowbot.adedoyin.dev" className="underline text-blue-500">
+                Chowbot
+              </Link>{" "}
+              came about. It lets you order food from Chowdeck through your AI
+              assistant.
+            </p>
+
+            <br />
+
+            <p>
+              Outside work, I mentor and judge at AI hackathons and work on open
+              source projects.
             </p>
 
             <Separator className="my-5" />
