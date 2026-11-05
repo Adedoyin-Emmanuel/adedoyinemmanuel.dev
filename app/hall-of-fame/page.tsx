@@ -63,7 +63,7 @@ const HallOfFame = () => {
                 <span className="font-medium text-foreground">Team Leadership:</span> I coordinate engineering activities, keep track of team progress, follow up on tasks and deliverables, and support the team to make sure we're building and shipping products effectively, while staying actively involved in product development and technical implementation.
               </li>
               <li>
-                <span className="font-medium text-foreground">Builder:</span> Building and shipping production features for <span className="italic">Builder</span>, an AI-powered software development platform used by 10,000+ users.
+                <span className="font-medium text-foreground">Builder:</span> Building and shipping production features for <span className="italic">Builder</span>, an AI-powered software development platform used by 10k+ users.
               </li>
               <li>
                 <span className="font-medium text-foreground">Agentic Core Architectures:</span> Engineered autonomous state machines for task execution within Builder, enabling LLM agents to auto-start, self-assign, track, and complete full-stack features sequentially.
@@ -95,7 +95,7 @@ const HallOfFame = () => {
                 >
                   NativeBuilder: Build Without Limits
                 </Link>{" "}
-                hackathon on Lablab, which we organized. It drew over 3,000 participants and hundreds of shipped products.
+                hackathon on Lablab, which we organized. It drew 3k+ participants and hundreds of shipped products.
               </li>
               <li>
                 Technical IBM mentor at the{" "}
@@ -106,7 +106,8 @@ const HallOfFame = () => {
                 >
                   IBM Bob 2 Hackathon
                 </Link>
-                .
+                , with 15k+ participants, 3.4k+ teams and 1.1k+ AI
+                applications built.
               </li>
             </ul>
           </li>
@@ -152,7 +153,7 @@ const HallOfFame = () => {
               HNGX Finalist
             </Link>{" "}
             specialized as a Backend Engineer, ranked among the top 300 out of
-            11,000 participants in an internship program.
+            11k+ participants in an internship program.
           </li>
 
           <li>
